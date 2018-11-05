@@ -19,7 +19,7 @@
 | gameobj.py       | Class for all moving game objects.                                              |
 | gameoverscr.py   | Module for game over screen.                                                    |
 | hpbar.py         | Class for player's health point bar indicator.                                  |
-| imgobj.py        | Class for rendering image on screen.                                            |
+| imgobj.py        | Class for rendering static image on screen.                                     |
 | main.py          | Main game loop. (Game entry point)                                              |
 | persistence.py   | Module for loading/saving game settings, high scores and rankings into storage. |
 | playership.py    | Class for the player's ship.                                                    |
