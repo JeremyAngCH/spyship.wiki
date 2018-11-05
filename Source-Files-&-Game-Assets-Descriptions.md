@@ -62,3 +62,16 @@
 | res/img/title.png        | Game's title "SPYSHIP"                                    |
 
 ## Audio
+| Files                     | Descriptions                                                             |
+|---------------------------|--------------------------------------------------------------------------|
+| res/audio/beep.wav        | Button hit / menu selections.                                            |
+| res/audio/bexp.wav        | Explosion sound for big enemy spaceship (Enemy04 / Enemy05).             |
+| res/audio/bgmusicloop.wav | Background music loop.                                                   |
+| res/audio/done.wav        | Done entering player's name for high score ranking.                      |
+| res/audio/eexp.wav        | Explosion sound for small enemy spaceship (Enemy01 / Enemy02 / Enemy03). |
+| res/audio/gameover.wav    | Game over.                                                               |
+| res/audio/gamestart.ogg   | Game start.                                                              |
+| res/audio/hit.wav         | Player's ship being hit by bullet.                                       |
+| res/audio/hppowerup.wav   | Player acquires power-up.                                                |
+| res/audio/pexp.wav        | Explosion sound for player's spaceship.                                  |
+| res/audio/pshoot.wav      | Player's shooting sound effect.                                          |
