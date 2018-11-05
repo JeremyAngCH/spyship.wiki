@@ -35,5 +35,30 @@
 | titlescr.py      | Module for title / main menu screen.                                            |
 
 ## Graphics
+| Files                    | Descriptions                                              |
+|--------------------------|-----------------------------------------------------------|
+| res/img/steroid01.png    | Dark gray asteroid.                                       |
+| res/img/asteroid02.png   | Dark brown asteroid.                                      |
+| res/img/bullet01.png     | Player's bullet.                                          |
+| res/img/bullet02.png     | Enemy's bullet.                                           |
+| res/img/character01.png  | Smaller bitmap fonts.                                     |
+| res/img/character02.png  | Bigger bitmap fonts.                                      |
+| res/img/enemyship01.png  | Enemy01                                                   |
+| res/img/enemyship02.png  | Enemy02                                                   |
+| res/img/enemyship03.png  | Enemy03                                                   |
+| res/img/enemyship04.png  | Enemy04                                                   |
+| res/img/enemyship05.png  | Enemy05                                                   |
+| res/img/explosion01.png  | Explosion for all spaceships.                             |
+| res/img/explosion02.png  | Small explosion when player's spaceship is hit by bullet. |
+| res/img/fire01.png       | Fire for player's spaceship.                              |
+| res/img/fire02.png       | Fire for enemy's spaceship.                               |
+| res/img/gameover.png     | "Game Over"                                               |
+| res/img/highscores.png   | "High Scores"                                             |
+| res/img/hpbar.png        | Player's health point bar indicator.                      |
+| res/img/playershield.png | Player's protection shield.                               |
+| res/img/playership.png   | Player's spaceship.                                       |
+| res/img/powerup01.png    | Health point power-up.                                    |
+| res/img/spacebg.png      | Space background image.                                   |
+| res/img/title.png        | Game's title "SPYSHIP"                                    |
 
 ## Audio
