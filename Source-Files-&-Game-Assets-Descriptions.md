@@ -1,6 +1,7 @@
-# Python Code
-| asteroid.py      | Class for rocks floating in space.                                              |
+## Python Code
+| Files            | Descriptions                                                                    |
 |------------------|---------------------------------------------------------------------------------|
+| asteroid.py      | Class for rocks floating in space.                                              |
 | audio.py         | Module for loading/playing sound effects and background music.                  |
 | baseobj.py       | Base class for game objects.                                                    |
 | bmptext.py       | Class for rendering bitmap text on screen.                                      |
@@ -33,6 +34,6 @@
 | spritesheet.py   | Class for extracting animation frames from the image file.                      |
 | titlescr.py      | Module for title / main menu screen.                                            |
 
-# Graphics
+## Graphics
 
-# Audio
+## Audio
